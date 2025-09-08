@@ -1,0 +1,90 @@
+@media (width >= 1024px) {
+  .header {
+    width: 100%;
+    min-width: 1024px;
+  }
+}
+
+:root {
+  --blue: #00acdc;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  font-weight: 500;
+}
+
+.header {
+  box-sizing: border-box;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-left: 50px;
+  padding-right: 50px;
+  display: flex;
+}
+
+.header .nav__link {
+  color: #fff;
+  align-items: center;
+  text-decoration: none;
+  display: flex;
+  position: relative;
+}
+
+.home__logo {
+  height: 40px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.nav__list {
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.home {
+  line-height: 0;
+  display: inline-block;
+}
+
+.nav__list .nav__item:not(:last-child) {
+  margin-right: 20px;
+}
+
+.nav__item .nav__link {
+  color: #000;
+  text-transform: uppercase;
+  height: 60px;
+  font-size: 12px;
+}
+
+.nav__item .nav__link:hover {
+  color: var(--blue);
+}
+
+.nav__item .is-active {
+  color: var(--blue);
+  position: relative;
+}
+
+.is-active:after {
+  content: "";
+  background-color: var(--blue);
+  border-radius: 8px;
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+}
+
+.nav__link[data-qa="hover"]:after {
+  color: var(--blue);
+}
+/*# sourceMappingURL=index.2cdaf7bc.css.map */
